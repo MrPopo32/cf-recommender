@@ -1,0 +1,1085 @@
+tagId,tag
+93581,007
+95822,007 (series)
+81544,18th century
+7568,1920s
+72466,1930s
+75183,1950s
+46682,1960s
+58495,1970s
+98702,1980s
+6846,19th century
+86963,3d
+77958,70mm
+74255,80s
+108192,9/11
+22,aardman
+93675,abortion
+17484,absurd
+42940,action
+36726,action packed
+62722,adaptation
+60807,adapted from:book
+3288,adapted from:comic
+13576,adapted from:game
+59359,addiction
+43635,adolescence
+58219,adoption
+105098,adultery
+37116,adventure
+92982,affectionate
+78620,afi 100
+50895,afi 100 (movie quotes)
+4039,africa
+1739,afterlife
+102501,aging
+107820,aids
+108266,airplane
+68029,airport
+17605,alaska
+29853,alcatraz
+28488,alcoholism
+52206,alien
+24897,alien invasion
+34379,aliens
+91398,allegory
+33012,almodovar
+30761,alone in the world
+41546,alter ego
+44827,alternate endings
+106130,alternate history
+27521,alternate reality
+50220,alternate universe
+15418,amazing cinematography
+76927,amazing photography
+93478,american civil war
+26543,amnesia
+29358,amy smart
+20052,android(s)/cyborg(s)
+6289,androids
+92558,animal movie
+14267,animals
+34442,animated
+20919,animation
+89954,anime
+71445,antarctica
+43244,anti-hero
+47505,anti-semitism
+84296,anti-war
+76323,apocalypse
+34624,archaeology
+12389,argentina
+101945,arms dealer
+94249,arnold
+23092,art
+57681,art house
+38317,artificial intelligence
+100438,artist
+74768,artistic
+35772,artsy
+59877,assassin
+27671,assassination
+38822,astronauts
+40895,atheism
+7923,atmospheric
+89434,australia
+53329,australian
+32351,author:alan moore
+32166,author:neil gaiman
+55412,autism
+3809,aviation
+59201,awesome
+75141,awesome soundtrack
+61853,bad
+59447,bad acting
+109660,bad cgi
+79183,bad ending
+52210,bad plot
+102785,bad science
+23407,bad script
+86223,bad sequel
+15686,ballet
+30473,bank robbery
+53615,baseball
+21285,based on a book
+39222,based on a comic
+91212,based on a play
+63379,based on a true story
+107419,based on a tv show
+61729,based on a video game
+79034,based on book
+99690,based on comic
+49011,based on true story
+37579,basketball
+104313,batman
+55868,beatles
+14414,beautiful
+106238,beautiful scenery
+28010,beautifully filmed
+104774,beauty pageant
+75463,beer
+40988,berlin
+25733,best war films
+17950,betrayal
+50866,better than expected
+76790,better than the american version
+74387,biblical
+37183,big budget
+82383,biographical
+101162,biography
+2429,biopic
+81042,birds
+28964,biting
+75548,bittersweet
+34942,black and white
+78475,black comedy
+27665,blaxploitation
+30859,bleak
+52445,blindness
+70158,blood
+91122,bloody
+5137,boarding school
+2960,boat
+101432,bollywood
+63880,bombs
+2023,bond
+72726,book was better
+59199,books
+58352,boring
+75512,boring!
+12780,boston
+99503,bowling
+85885,boxing
+100448,brainwashing
+31468,brazil
+87409,breathtaking
+13526,brilliant
+80181,british
+77059,british comedy
+40703,broadway
+97273,brothers
+42128,brutal
+100979,brutality
+67843,buddy movie
+74587,bullshit history
+104090,bullying
+59722,business
+26065,c.s. lewis
+20170,california
+108849,camp
+47240,campy
+51190,canada
+35730,cancer
+103436,cannibalism
+27374,caper
+62229,capitalism
+12420,car chase
+73281,carrie-anne moss
+6681,cars
+55743,cartoon
+46678,casino
+31406,catastrophe
+6664,catholicism
+33676,censorship
+5868,cerebral
+87523,cgi
+82899,character study
+48749,chase
+12775,cheating
+39571,cheerleading
+68660,cheesy
+42441,chess
+63203,chicago
+66988,chick flick
+50945,child abuse
+65940,childhood
+6384,children
+60876,china
+60901,chocolate
+36662,chris tucker
+270,christian
+21872,christianity
+51465,christmas
+75591,cia
+78736,cinematography
+81861,circus
+6711,civil war
+59650,classic
+44193,classic car
+100479,classical music
+59167,claustrophobic
+43980,claymation
+77762,clever
+37886,clones
+54797,clowns
+3694,coen bros
+37642,coen brothers
+43493,cold war
+64591,college
+95067,colonialism
+65225,colourful
+37108,comedy
+76402,comic
+52623,comic book
+63080,comic book adaption
+70699,comics
+9953,coming of age
+86267,coming-of-age
+53917,communism
+32745,compassionate
+30495,competition
+74606,complex
+30987,complex characters
+61340,complicated
+61003,complicated plot
+24203,computer animation
+103461,computer game
+80606,computers
+78245,con artists
+79650,con men
+97530,confrontational
+21054,confusing
+84104,conspiracy
+7172,controversial
+91482,cooking
+648,cool
+100816,corny
+86885,corporate america
+16575,corruption
+3519,costume drama
+101210,courage
+70735,court
+79730,courtroom
+82335,courtroom drama
+68467,crappy sequel
+84026,crazy
+90280,creativity
+82408,creepy
+65332,crime
+101177,crime gone awry
+68024,criterion
+13594,cross dressing
+41782,crude humor
+53386,cuba
+81964,cult
+33884,cult classic
+95962,cult film
+758,culture clash
+29910,cute
+2543,cute!
+90705,cyberpunk
+10134,cyborgs
+35099,cynical
+6788,dance
+20751,dancing
+43819,dark
+84683,dark comedy
+106375,dark fantasy
+76861,dark hero
+61999,dark humor
+9723,dc comics
+60673,deadpan
+3175,death
+24390,death penalty
+34590,demons
+74336,depp & burton
+93702,depressing
+102837,depression
+29403,desert
+49433,destiny
+77327,detective
+68373,devil
+3771,dialogue
+50162,dialogue driven
+35306,dinosaurs
+72270,directorial debut
+65929,disability
+109147,disappointing
+46673,disaster
+43247,disney
+53486,disney animated feature
+20524,distopia
+34763,disturbing
+48211,divorce
+27468,doctors
+94577,documentary
+29082,dog
+30063,dogs
+42194,dolphins
+69736,downbeat
+88692,dr. seuss
+62297,dragon
+30356,dragons
+86247,drama
+37488,dramatic
+48722,dreamlike
+31115,dreams
+96878,dreamworks
+25775,drinking
+96517,drug abuse
+55188,drugs
+9050,dumb
+7115,dumb but funny
+93339,dynamic cgi action
+60797,dysfunctional family
+35374,dystopia
+19902,dystopic future
+34294,earnest
+30958,easily confused with other movie(s) (title)
+15906,east germany
+61982,eccentricity
+104971,ecology
+98134,educational
+16391,eerie
+44202,effects
+48741,egypt
+85271,emma watson
+7892,emotional
+104594,end of the world
+43724,england
+28024,enigmatic
+41968,ennio morricone
+65274,enormously long battle scene
+93944,ensemble cast
+74665,entertaining
+13254,entirely dialogue
+32192,environment
+27713,environmental
+54322,epic
+102094,erotic
+103285,espionage
+69540,ethnic conflict
+68599,evolution
+29341,excellent
+53759,excellent script
+86410,exceptional acting
+66708,exciting
+46367,existentialism
+86190,explosions
+37084,factual
+21848,fairy tale
+14427,fairy tales
+68887,fake documentary
+90720,family
+10213,family bonds
+17324,family drama
+89360,fantasy
+78097,fantasy world
+57164,farce
+49415,fascism
+38937,fashion
+55204,fast paced
+11539,father daughter relationship
+71283,father son relationship
+16784,father-son relationship
+100740,fbi
+55795,feel good movie
+57156,feel-good
+82943,fight scenes
+93615,fighting
+47033,fighting the system
+31603,figure skating
+19406,film noir
+96572,finnish
+16992,firefly
+69649,first contact
+79544,fish
+93417,flashbacks
+10055,food
+8196,football
+66581,forceful
+50409,foreign
+44714,foul language
+42638,fountain of youth
+108946,france
+5077,franchise
+1485,francis ford copolla
+104838,free speech
+8695,french
+10736,friendship
+107721,frightening
+78638,fun
+62768,fun movie
+103499,funniest movies
+60591,funny
+68183,funny as hell
+6270,future
+101412,futuristic
+10306,gambling
+28058,gangs
+90140,gangster
+36644,gangsters
+102081,gay
+915,gay character
+21775,geek
+87509,geeks
+92037,genetics
+48306,genius
+17550,genocide
+43798,george orwell
+69694,german
+30357,germany
+22103,ghosts
+41838,ghosts/afterlife
+78030,giant robots
+48894,gilliam
+4182,girlie movie
+107650,glbt
+46844,global warming
+71084,god
+70640,golden palm
+12231,golf
+11377,good
+83767,good acting
+6145,good action
+28376,good dialogue
+87755,good music
+84508,good romantic comedies
+13309,good sequel
+28911,good soundtrack
+83128,good story
+90023,good versus evil
+66744,goofy
+104844,gore
+44496,goretastic
+16473,gory
+31061,goth
+18598,gothic
+106510,graphic design
+98045,graphic novel
+68199,gratuitous violence
+18475,great
+11892,great acting
+79487,great cinematography
+32296,great dialogue
+104145,great ending
+92401,great movie
+53666,great music
+59530,great soundtrack
+81659,greed
+84402,grim
+96226,grindhouse
+37251,gritty
+88784,gross-out
+23148,gruesome
+74866,guilt
+27691,guilty pleasure
+108057,gulf war
+86143,gunfight
+82082,guns
+27220,hackers
+36570,hacking
+29794,halloween
+103089,hallucinatory
+34532,handycam
+29017,hannibal lecter
+75406,happy ending
+101958,harry potter
+91611,harsh
+41414,haunted house
+8527,hawaii
+107922,heartbreaking
+62067,heartwarming
+34966,heist
+84460,heroin
+55266,heroine
+81788,heroine in tight suit
+102488,high fantasy
+38001,high school
+51152,highly quotable
+7613,hilarious
+167,hillarious
+64599,hip hop
+1732,historical
+16802,history
+9063,hit men
+53250,hitchcock
+43664,hitman
+45359,holiday
+60851,hollywood
+62377,holocaust
+88474,homeless
+62797,homophobia
+21471,homosexuality
+56975,honest
+30054,hong kong
+33344,horrible
+13978,horror
+7903,horses
+99360,hospital
+27133,hostage
+87004,hotel
+43121,humanity
+74592,humor
+99747,humorous
+102261,hunting
+92902,idealism
+86893,identity
+13628,idiotic
+91229,imaginary friend
+50413,imagination
+63677,imdb top 250
+75393,immigrants
+60924,immortality
+104207,incest
+11329,independent film
+30996,india
+105147,indiana jones
+93802,indians
+102362,indie
+86833,innocence lost
+98490,insanity
+10265,inspirational
+104231,inspiring
+28496,intellectual
+67183,intelligent
+17704,intelligent sci-fi
+57613,intense
+3668,interesting
+104324,internet
+40027,interracial romance
+70629,intimate
+105099,investigation
+26778,iran
+80127,iraq
+65395,iraq war
+53455,ireland
+53576,irish
+60280,irish accent
+10564,ironic
+39276,irreverent
+99075,islam
+24006,island
+24282,isolation
+78804,israel
+103949,italian
+75015,italy
+32617,james bond
+33210,jane austen
+22177,japan
+88637,japanese
+81806,jay and silent bob
+71495,jazz
+51676,jewish
+46718,jews
+10613,journalism
+48983,judaism
+43498,jungle
+13700,justice
+48914,kick-butt women
+86857,kidnapping
+67609,kids
+40744,kids and family
+75523,king arthur
+42199,kubrick
+41380,kung fu
+11701,kurosawa
+54576,lame
+23337,las vegas
+46087,latin america
+76572,lawyer
+29035,lawyers
+109249,lesbian
+30656,life
+54122,life & death
+60362,life philosophy
+38908,light
+54402,lions
+31369,literary adaptation
+63311,literature
+76373,liv tyler
+47810,london
+80271,lone hero
+48292,loneliness
+21397,long
+24678,los angeles
+58846,love
+54534,love story
+74824,low budget
+19077,lynch
+90417,lyrical
+40263,macabre
+59835,mad scientist
+74355,made for tv
+3738,mafia
+43394,magic
+76150,male nudity
+97751,man versus machine
+13435,manipulation
+76195,marijuana
+7603,marriage
+36301,mars
+83106,martial arts
+9530,marvel
+93463,marx brothers
+42812,masterpiece
+71998,math
+101966,mathematics
+100090,medieval
+24993,meditative
+95258,melancholic
+41510,melancholy
+51703,memory
+14756,memory loss
+67851,mental hospital
+68350,mental illness
+83014,mentor
+54490,metaphysics
+65654,mexico
+8741,middle east
+72859,midlife crisis
+82547,military
+21777,mindfuck
+58336,mining
+38720,minnesota
+50126,mission from god
+2145,mistaken identity
+74203,miyazaki
+32268,mob
+99913,mockumentary
+53633,modern fantasy
+67911,money
+55209,monkey
+99159,monster
+51285,monty python
+17988,moody
+39803,moon
+3495,moral ambiguity
+109333,morality
+92456,mother daughter relationship
+21489,mother-son relationship
+58927,motorcycle
+71625,mountain climbing
+74488,movie business
+50800,movielens top pick
+96678,moving
+663,mtv
+92930,multiple storylines
+362,mummy
+32860,muppets
+66794,murder
+71511,murder mystery
+6528,music
+6392,music business
+100373,musical
+41522,musicians
+71554,mutants
+70943,mystery
+25968,mythology
+80090,narrated
+32700,nasa
+37474,native americans
+94096,natural disaster
+62128,nature
+36965,nazi
+43609,nazis
+30385,neil gaiman
+53095,neo-nazis
+21992,neo-noir
+72438,nerds
+6965,new jersey
+109336,new orleans
+52350,new york
+51350,new york city
+6302,new zealand
+15904,ninja
+85818,no dialogue
+15086,no plot
+82491,nocturnal
+8077,noir
+8366,noir thriller
+79460,non-hollywood ending
+82611,non-linear
+5748,nonlinear
+74073,nostalgia
+2688,nostalgic
+49235,not as good as the first
+81754,not funny
+47652,notable nudity
+29152,notable soundtrack
+79006,nuclear
+84197,nuclear bomb
+87923,nuclear war
+45227,nudity
+101580,nudity (full frontal - brief)
+88537,nudity (full frontal - notable)
+86492,nudity (full frontal)
+2428,nudity (rear)
+10567,nudity (topless - brief)
+94177,nudity (topless - notable)
+25514,nudity (topless)
+75536,obsession
+38941,ocean
+76241,off-beat comedy
+25001,office
+30728,oil
+17352,olympics
+27634,ominous
+103094,opera
+37068,organized crime
+70479,original
+37859,original plot
+93183,orphans
+91846,oscar
+106267,oscar (best actor)
+48566,oscar (best actress)
+107305,oscar (best cinematography)
+19475,oscar (best directing)
+14076,oscar (best effects - visual effects)
+47975,oscar (best foreign language film)
+29311,oscar (best music - original score)
+12453,oscar (best music - original song)
+55404,oscar (best picture)
+100098,oscar (best sound)
+46914,oscar (best supporting actor)
+108365,oscar (best supporting actress)
+28428,oscar (best writing - screenplay written directly for the screen)
+46721,oscar winner
+70043,over the top
+18699,overrated
+27589,palestine
+31270,parallel universe
+24675,paranoia
+89067,paranoid
+20629,parenthood
+3185,paris
+94930,parody
+14693,passionate
+72109,penguins
+51934,perfect
+91905,period piece
+20248,peter pan
+19152,pg
+63071,pg-13
+32652,philip k. dick
+82280,philosophical
+84393,philosophy
+82958,photographer
+52563,photography
+29245,pigs
+12183,pirates
+14696,pixar
+30970,pixar animation
+103753,plot
+15627,plot holes
+24018,plot twist
+47380,poetry
+76660,poignant
+53569,pointless
+91340,poker
+59938,police
+71640,police corruption
+47735,police investigation
+20373,political
+86819,politics
+108852,pornography
+21710,post apocalyptic
+52718,post-apocalyptic
+24582,poverty
+76462,powerful ending
+4557,predictable
+39030,pregnancy
+50637,prejudice
+48581,prequel
+49085,president
+562,pretentious
+15332,prison
+49765,prison escape
+1696,private detective
+30436,prohibition
+7368,propaganda
+104475,prostitution
+19303,psychedelic
+75771,psychiatrist
+59314,psychiatry
+104622,psychological
+29402,psychology
+64193,pulp
+53720,punk
+38113,puppets
+109037,queer
+52344,quirky
+5979,quotable
+1853,rabbits
+15742,race
+48621,race issues
+26646,racing
+8820,racism
+71935,rags to riches
+29380,rape
+106765,rats
+19538,realistic
+73489,realistic action
+14536,rebellion
+76395,redemption
+73993,reflective
+2176,relationships
+52817,religion
+42322,remade
+11463,remake
+57872,revenge
+18901,revolution
+19275,ridiculous
+58847,rio de janeiro
+11299,road movie
+53830,road trip
+101979,roald dahl
+68886,robbery
+52996,robert downey jr
+86168,robert ludlum
+66524,robot
+48262,robots
+59256,rock and roll
+35012,romance
+39325,romantic
+21361,romantic comedy
+1429,rome
+105753,runaway
+26296,russia
+2913,russian
+89791,sacrifice
+107327,sad
+43864,sad but good
+17280,samurai
+7333,san francisco
+34790,sappy
+100485,sarcasm
+29527,satire
+94700,satirical
+56919,saturn award (best special effects)
+60953,scary
+40088,scenic
+100629,schizophrenia
+72026,school
+40185,sci fi
+16788,sci-fi
+37735,science
+16213,science fiction
+39942,scifi
+14120,scifi cult
+75517,scotland
+74636,screwball
+58240,screwball comedy
+107282,script
+112,secret service
+7448,secrets
+23271,segregation
+18594,self discovery
+42124,sentimental
+26615,sequel
+9395,sequels
+30479,serial killer
+92635,series
+66348,sex
+78813,sex comedy
+64694,sexual
+93142,sexual abuse
+42380,sexuality
+56661,sexualized violence
+70492,sexy
+92869,shakespeare
+29209,shallow
+48774,shark
+13110,shopping
+42140,short-term memory loss
+53766,silly
+11685,silly fun
+12011,simple
+62534,single father
+91238,sisters
+95393,skinhead
+96729,slackers
+86454,slapstick
+75421,slasher
+87237,slavery
+87183,slow
+101071,slow paced
+32129,small town
+14131,so bad it's funny
+88759,so bad it's good
+68211,soccer
+78672,social commentary
+41498,solitude
+84462,sophia coppola
+10004,south africa
+22385,south america
+3063,southern theme
+2117,space
+98207,space opera
+61224,space program
+39212,space travel
+90228,spaghetti western
+10298,spain
+15517,spanish
+86766,spanish civil war
+98149,special
+14251,special effects
+40106,spelling bee
+19715,spielberg
+87433,spies
+53441,splatter
+56861,spock
+45327,spoof
+102445,sports
+7580,spy
+44770,spying
+49622,stage magic
+28414,stand-up comedy
+38283,star trek
+80366,star wars
+5415,steampunk
+29194,stereotypes
+29083,stoner movie
+65905,stop motion
+23610,stop-motion
+87298,story
+62526,storytelling
+66035,stranded
+68306,strange
+27141,strippers
+91655,studio ghibli
+83365,stunning
+69370,stupid
+96399,stupid as hell
+15576,stupidity
+74061,stylish
+61398,stylized
+33102,submarine
+36102,suburbia
+52458,suicide
+105433,suicide attempt
+63947,super hero
+48267,super-hero
+104610,superhero
+36828,superheroes
+26941,supernatural
+69459,suprisingly clever
+58498,surfing
+44944,surprise ending
+80402,surreal
+54190,surrealism
+26054,surveillance
+100429,survival
+20910,suspense
+73592,suspenseful
+106969,swashbuckler
+46182,swedish
+53699,sweet
+77313,switching places
+38923,sword fight
+100321,sword fighting
+96819,talking animals
+25087,talky
+107811,tarantino
+104039,teacher
+3052,tear jerker
+91165,technology
+6354,teen
+35105,teen movie
+108793,teenager
+13703,teenagers
+45745,teens
+11179,teleportation
+83935,television
+17194,tense
+33663,terminal illness
+79343,terrorism
+107643,thought-provoking
+28134,thriller
+103723,time
+75788,time loop
+89267,time travel
+86379,tokyo
+51224,tolkien
+97448,too long
+63325,torture
+15693,touching
+18006,toys
+2496,tragedy
+24478,train
+47339,trains
+66888,transformation
+94703,transgender
+29276,travel
+3129,treasure
+76795,treasure hunt
+81136,tricky
+2743,trilogy
+74881,true story
+64341,truman capote
+45055,twist
+45285,twist ending
+54491,twists & turns
+61826,undercover cop
+37589,underdog
+6498,underrated
+57160,understated
+97429,underwater
+95156,unfunny
+32963,unintentionally funny
+51603,unique
+48473,united nations
+9083,unlikely friendships
+103062,unrealistic
+52273,unusual plot structure
+11746,us history
+82326,utopia
+49682,vampire
+104946,vampire human love
+93019,vampires
+62192,vengeance
+69525,very funny
+27305,very good
+90189,very interesting
+62664,video game
+49956,video game adaptation
+73884,video games
+86463,videogame
+94530,vienna
+107212,vietnam
+74745,vietnam war
+26870,view askew
+69272,vigilante
+78683,vigilantism
+71336,violence
+55171,violent
+103360,virtual reality
+77793,virus
+54064,visceral
+12463,visual
+53302,visually appealing
+34369,visually stunning
+46912,visuals
+6937,voodoo
+74972,voyeurism
+1992,war
+10700,wartime
+58817,waste of time
+28314,watch the credits
+24698,weapons
+61242,wedding
+105224,weed
+22014,weird
+84031,werewolf
+107731,werewolves
+16158,western
+64302,whimsical
+76178,wilderness
+69037,wine
+21937,wistful
+55627,witch
+64910,witches
+6859,witty
+40924,wizards
+45275,women
+28952,working class
+44456,workplace
+98044,world politics
+85640,world war i
+34535,world war ii
+68314,writer's life
+21898,writers
+58892,wuxia
+22396,wwii
+70132,zombie
+45128,zombies

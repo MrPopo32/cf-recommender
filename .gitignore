@@ -1,0 +1,12 @@
+# Java build output
+bin/
+*.class
+
+# Generated experiment output
+results/
+graphs/
+
+# IDE and OS files
+.settings/
+.DS_Store
+Thumbs.db
